@@ -15,7 +15,9 @@ ships with ESMValTool as `recipe_thermodyn_diagtool.yml`.
 | `run_batch.sh` | For each `MODEL:MEMBER`: download, run ESMValTool for `hist-nat` and `historical`, collect, delete raw data |
 | `collect_results.py` | Annual global means of TheDiaTo output plus corrected terms recomputed from the raw fields → `results/smat_annual.csv` |
 | `analyze_results.py` | historical − hist-nat per model, multimodel statistics, CanESM5 noise → `results/summary.md`, `results/delta_*.csv`, `fig_delta_smat.pdf` |
+| `correction_effects.py` | Effect of each correction to TheDiaTo and consistency checks → `results/correction_effects.md` |
 | `cmip6_citations.py` | Data citations (DOI, creators) of each model's `historical` and `hist-nat` output from the DKRZ CMIP6 citation service → `results/cmip6_citations.json`, `results/cmip6_data.bib` (appended to `references.bib`), `results/cmip6_data_table.tex` (`tab:cmip6_data`) |
+| `dataset_versions.py` | Version and grid of each CMIP6 dataset used, from the ESGF index → `results/cmip6_dataset_versions.csv`. The runs took the latest version but did not record it; the lookup was made on the same day (2026-12-10) |
 | `results/done.txt` | Runs completed |
 
 Run with `python3 esgf_survey.py` (standard library only). The S_mat
@@ -33,8 +35,9 @@ therefore also writes `s_hor_c` (each year's global-mean TOA budget
 subtracted), `s_ver_turb` (turbulent fluxes `hfls + hfss`) and
 `s_mat_c = s_ver_turb + s_hor_c`, the column used in the analysis.
 `s_hor_c` is computed from annual means; TheDiaTo divides by T_E month by
-month, which adds a constant +1.3 to +1.9 mW m⁻² K⁻¹ (seasonal storage) that
-cancels in the difference.
+month, which adds a nearly constant +1.2 to +2.0 mW m⁻² K⁻¹ (seasonal storage;
+14 models) that cancels in the difference (−0.02 ± 0.03). In FGOALS-g3 N has an
+offset of ~5 W m⁻², which shifts the published term by −11 mW m⁻² K⁻¹ in both runs.
 
 ## Variables per TheDiaTo method
 

@@ -8,7 +8,7 @@ Production: An Accounting Framework for the Earth System* (M. V. C. Henriques).
 | Folder | What it produces | Article |
 |---|---|---|
 | [`country_energy/`](country_energy) | Country-level gross energy-use dissipation ṡ_anth = p_anth/T (2023): map, top-20 table, continent totals, physical vs substitution accounting, coverage and temperature sensitivity. Cached Our World in Data series; sources and dates in [`DATA_SOURCES.md`](country_energy/DATA_SOURCES.md) | Section *Spatial Distribution*, country map, top-20 table |
-| [`cmip6_hist_nat/`](cmip6_hist_nat) | Material entropy production in CMIP6 `historical` vs DAMIP `hist-nat` (15 models): ESMValTool/TheDiaTo recipes, corrected terms, annual global means, multimodel statistics, CMIP6 data citations | Section *Material Entropy Production in Paired CMIP6 Simulations*, CMIP6 figure and data table |
+| [`cmip6_hist_nat/`](cmip6_hist_nat) | Material entropy production in CMIP6 `historical` vs DAMIP `hist-nat` (15 models): ESMValTool/TheDiaTo recipes, corrected terms and the effect of each correction, annual global means, multimodel statistics, CMIP6 data citations and dataset versions | Section *Material Entropy Production in Paired CMIP6 Simulations*, CMIP6 figure and data table, Appendix A |
 | [`ceres_entropy/`](ceres_entropy) | Energy imbalance and outgoing entropy flux from CERES EBAF-TOA Ed4.2.1 (2001–2025), storage rate N/T | Section *Entropy Storage Implied by the Energy Imbalance* |
 | [`figure1/`](figure1) | TikZ source of the schematic (Figure 1) | Figure 1 |
 
@@ -27,7 +27,7 @@ checked without rerunning these steps.
 
 Henriques, M. V. C. (2026). *Anthropogenic entropy production: code and data*. Zenodo. https://doi.org/10.5281/zenodo.25069020
 
-This DOI always resolves to the latest version; version v1.0.0 is https://doi.org/10.5281/zenodo.25069021.
+This DOI always resolves to the latest version. The version-specific DOIs are listed on its Zenodo page.
 
 ## License
 

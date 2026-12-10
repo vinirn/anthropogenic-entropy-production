@@ -58,5 +58,6 @@ python3 fig5_p_anth_continents.py   # continent chart (matplotlib)
 | Dietary energy supply | ~3000 kcal/day per capita (2023) | FAOSTAT food balances, via OWID `daily-per-capita-caloric-supply` (2026-12-10) |
 | World population | 8.09 × 10⁹ (2023) | UN WPP 2024, via OWID energy dataset |
 | Data-centre electricity | ~485 TWh (2025), ~1.5 % of electricity | IEA (2026), *Key Questions on Energy and AI*; checked against the report (2026-12-10) |
+| Traditional biomass | ~40 EJ/yr (11 111 TWh in 2023, held constant by OWID after 2015; 1995–2014: 11 220–12 500 TWh) | Smil (2017), via OWID `global-energy-substitution` (2026-12-10) |
 | Primary energy growth since 1900 | ×14 incl. traditional biomass (1900: 12 100 TWh; 2023: 172 100 TWh) | Smil (2017) + Energy Institute, via OWID `global-energy-substitution` |
 | CMIP6 historical − hist-nat | see `cmip6_hist_nat/README.md` | ESGF |

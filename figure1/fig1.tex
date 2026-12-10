@@ -1,0 +1,54 @@
+\documentclass[tikz,border=10pt]{standalone}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta,positioning,decorations.pathmorphing}
+\begin{document}
+\begin{tikzpicture}[
+  >=Stealth,
+  process/.style={draw,rounded corners=4pt,align=center,font=\small,
+    text width=5.5cm,minimum height=1.05cm},
+  every node/.style={font=\small},
+  % Wavy radiation arrows: short wavelength for solar, long for thermal emission
+  wave/.style={decorate,decoration={snake,amplitude=1.4mm,segment length=#1,
+    pre length=1mm,post length=3mm}},
+  wave/.default=4.5mm
+]
+% One physical accounting boundary; interior boxes are process/reservoir labels.
+\draw[thick,rounded corners=8pt,fill=blue!5] (-3.7,-4.2) rectangle (3.7,4.0);
+\node[align=center] at (0,3.55)
+  {\textbf{Earth system: single planetary boundary}\\Top of the atmosphere};
+\node[process,fill=green!12] (other) at (0,2.1)
+  {$\dot{s}_{\mathrm{other}}^{\mathrm{real}}$\\Remaining processes\\including their response};
+\node[process,fill=orange!15] (human) at (0,0.3)
+  {$\dot{s}_{\mathrm{anth}}$\\Gross direct human production\\Flow-based and stock-based pathways};
+\node[process,fill=gray!15] (reservoir) at (0,-2.0)
+  {Internal geological reserves\\Slow exchange on\\industrial timescales};
+\draw[->,thick] (reservoir.north) -- (human.south)
+  node[midway,right,font=\scriptsize,align=left] {Internal energy\\mobilization};
+\node[align=center] at (0,-3.5)
+  {$\dot{s}_{\mathrm{prod}}^{\mathrm{real}}=
+     \dot{s}_{\mathrm{anth}}+\dot{s}_{\mathrm{other}}^{\mathrm{real}}$\\[3pt]
+   $ds^{\mathrm{real}}/dt=\dot{s}_{\mathrm{prod}}^{\mathrm{real}}
+     -\dot{s}_{\mathrm{exp}}^{\mathrm{real}}$};
+% Radiation: few short-wavelength solar arrows in, many long-wavelength thermal
+% arrows out (same energy, about 20 times more photons leaving; not to scale).
+\foreach \y in {1.35,0.65}
+  \draw[->,thick,orange!85!black,wave=2.6mm] (-6.6,\y) -- (-3.7,\y);
+\node[align=center,font=\scriptsize,orange!85!black] at (-5.15,2.0)
+  {Incoming solar\\radiation};
+\node[align=center,font=\scriptsize] at (-5.15,-0.05)
+  {$F_{\mathrm{in}}$ (absorbed), $\dot{s}_{\mathrm{in}}$\\$T_\odot\approx5778$ K};
+\foreach \y in {2.2,1.6,1.0,0.4,-0.2}
+  \draw[->,thick,red!70!black,wave=6.5mm] (3.7,\y) -- (6.6,\y);
+\node[align=center,font=\scriptsize,red!70!black] at (5.15,2.85)
+  {Outgoing thermal\\radiation};
+\node[align=center,font=\scriptsize] at (5.15,-0.9)
+  {$F_{\mathrm{out}}\approx F_{\mathrm{in}}$\\$\dot{s}_{\mathrm{out}}\gg\dot{s}_{\mathrm{in}}$\\$T_e\approx255$ K};
+% Comparison is outside the physical diagram, not an incoming flux.
+\node[align=center,text width=12cm] at (0,-5.2)
+  {\textbf{Comparison with a separate reference scenario}\\[3pt]
+   Same boundary; no post-1850 industrialization\\[4pt]
+   $\Delta\dot{s}_{\mathrm{prod}}=
+   \dot{s}_{\mathrm{prod}}^{\mathrm{real}}-\dot{s}_{\mathrm{prod}}^{\mathrm{cf}}$
+   \quad (either sign)};
+\end{tikzpicture}
+\end{document}

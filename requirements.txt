@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+plotly<6
+kaleido==0.2.1
+netCDF4
+xarray
+pyyaml

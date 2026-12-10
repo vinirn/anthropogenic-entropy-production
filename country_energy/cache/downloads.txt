@@ -1,0 +1,3 @@
+2026-12-10  owid-energy-data.csv  https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv
+2026-12-10  land-area-km.csv  https://ourworldindata.org/grapher/land-area-km.csv?v=1&csvType=full&useColumnShortNames=false
+2026-12-10  average-annual-surface-temperature.csv  https://ourworldindata.org/grapher/average-annual-surface-temperature.csv?v=1&csvType=full&useColumnShortNames=false

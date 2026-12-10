@@ -1,0 +1,21 @@
+{
+  "title": "Anthropogenic entropy production: code and data",
+  "upload_type": "software",
+  "description": "Code and data behind the article 'Gross and Net Anthropogenic Entropy Production: An Accounting Framework for the Earth System'. country_energy/: country-level gross energy-use dissipation with cached Our World in Data series; cmip6_hist_nat/: material entropy production in CMIP6 historical vs DAMIP hist-nat (ESMValTool recipes, corrections to the TheDiaTo terms, annual global means, data citations); ceres_entropy/: CERES EBAF check of the entropy storage constraint; figure1/: TikZ source of Figure 1. Code is released under the MIT License; text, figures and derived data under CC BY 4.0. Third-party data keep their providers' terms.",
+  "creators": [
+    {
+      "name": "Henriques, Marcos Vinícius Cândido",
+      "affiliation": "Universidade Federal Rural do Semi-Árido (UFERSA)",
+      "orcid": "0000-0002-4411-3635"
+    }
+  ],
+  "keywords": [
+    "entropy production",
+    "climate system",
+    "thermodynamics",
+    "energy use",
+    "CMIP6",
+    "DAMIP"
+  ],
+  "license": "MIT"
+}

@@ -1,5 +1,7 @@
 # Anthropogenic entropy production: code and data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25069020.svg)](https://doi.org/10.5281/zenodo.25069020)
+
 Code and data behind the article *Gross and Net Anthropogenic Entropy
 Production: An Accounting Framework for the Earth System* (M. V. C. Henriques).
 
@@ -20,6 +22,12 @@ The CMIP6 analysis additionally needs [ESMValTool](https://www.esmvaltool.org/)
 2.15 and access to ESGF; the full CERES file needs a NASA Earthdata login.
 All outputs used in the article are included, so the figures and tables can be
 checked without rerunning these steps.
+
+## How to cite
+
+Henriques, M. V. C. (2026). *Anthropogenic entropy production: code and data*. Zenodo. https://doi.org/10.5281/zenodo.25069020
+
+This DOI always resolves to the latest version; version v1.0.0 is https://doi.org/10.5281/zenodo.25069021.
 
 ## License
 
